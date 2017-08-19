@@ -1,0 +1,68 @@
+
+# Change Log for krail-i18n-api
+
+
+# [0.10.1.0.01eff1f](https://github.com/davidsowerby/krail-i18n-api/tree/0.10.1.0.01eff1f) (2017-08-18)
+
+## Summary
+
+- Updated eventbus api
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated eventbus api
+
+
+---
+---
+
+# [0.10.0.0.c4f19a9](https://github.com/davidsowerby/krail-i18n-api/tree/0.10.0.0.c4f19a9) (2017-08-18)
+
+## Summary
+
+- NamedAndDescribed added
+- NamedAndDescribed added
+
+
+## Issues closed
+   None
+
+## Detail
+
+NamedAndDescribed added
+
+
+---
+
+NamedAndDescribed added
+
+
+---
+---
+
+# [0.9.0.0.429340b](https://github.com/davidsowerby/krail-i18n-api/tree/0.9.0.0.429340b) (2017-08-17)
+
+## Summary
+
+- Initial extract from krail core
+- Initial commit
+
+
+## Issues closed
+   None
+
+## Detail
+
+Initial extract from krail core
+
+
+---
+
+Initial commit
+
+---
+---
