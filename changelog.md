@@ -2,6 +2,24 @@
 # Change Log for krail-i18n-api
 
 
+# [0.11.0.0.4717715](https://github.com/davidsowerby/krail-i18n-api/tree/0.11.0.0.4717715) (2017-08-19)
+
+## Summary
+
+- Merged in I18N-persist-api. Added MockTranslate.  I18NPersistenceInfo implements PersistenceInfo
+
+
+## Issues closed
+   None
+
+## Detail
+
+Merged in I18N-persist-api. Added MockTranslate.  I18NPersistenceInfo implements PersistenceInfo
+
+
+---
+---
+
 # [0.10.1.0.01eff1f](https://github.com/davidsowerby/krail-i18n-api/tree/0.10.1.0.01eff1f) (2017-08-18)
 
 ## Summary
