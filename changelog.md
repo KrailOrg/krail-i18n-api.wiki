@@ -2,6 +2,28 @@
 # Change Log for krail-i18n-api
 
 
+# [0.12.0.0.c4bd634](https://github.com/davidsowerby/krail-i18n-api/tree/0.12.0.0.c4bd634) (2017-08-20)
+
+## Summary
+
+- Changes to use of PersistenceInfo
+
+
+## Issues closed
+   None
+
+## Detail
+
+Changes to use of PersistenceInfo
+
+I18NPersistenceEnabler implements PersistenceInfo.
+@PatternDaoProviders deleted, no longer required, as I18NPersistenceInfo identifies itself.
+I18NPersistenceHelper returns corrected binder for I18NPersistenceInfo
+
+
+---
+---
+
 # [0.11.0.0.4717715](https://github.com/davidsowerby/krail-i18n-api/tree/0.11.0.0.4717715) (2017-08-19)
 
 ## Summary
