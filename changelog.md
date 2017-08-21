@@ -2,6 +2,30 @@
 # Change Log for krail-i18n-api
 
 
+# [0.14.1.0.7a04e97](https://github.com/davidsowerby/krail-i18n-api/tree/0.14.1.0.7a04e97) (2017-08-20)
+
+## Summary
+
+- Updated persist-api
+- Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/davidsowerby/krail-i18n-api/issues/1)
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated persist-api
+
+
+---
+
+Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/davidsowerby/krail-i18n-api/issues/1)
+
+
+---
+---
+
 # [0.11.0.0.4717715](https://github.com/davidsowerby/krail-i18n-api/tree/0.11.0.0.4717715) (2017-08-19)
 
 ## Summary
