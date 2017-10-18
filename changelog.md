@@ -2,7 +2,25 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.0.1](https://github.com/davidsowerby/krail-i18n-api/tree/) (2017-10-18)
+# [0.15.1.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2017-10-18)
+
+## Summary
+
+- Updated compile dependencies
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated compile dependencies
+
+
+---
+---
+
+# [0.15.0.1](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.0.1) (2017-10-18)
 
 ## Summary
 
