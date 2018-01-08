@@ -2,7 +2,25 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.1.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2017-10-18)
+# [0.15.2.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-01-08)
+
+## Summary
+
+- Updated to latest eventbus-api, only affects MockCurrentLocale
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated to latest eventbus-api, only affects MockCurrentLocale
+
+
+---
+---
+
+# [0.15.1.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.1.0) (2017-10-18)
 
 ## Summary
 
