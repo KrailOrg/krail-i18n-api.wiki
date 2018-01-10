@@ -2,7 +2,31 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.2.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-01-08)
+# [0.15.3.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-01-10)
+
+## Summary
+
+- Added Gradle wrapper
+- Updated to latest uk.q3c.krail:eventbus-api:0.11.0.0, only affects MockCurrentLocale
+
+
+## Issues closed
+   None
+
+## Detail
+
+Added Gradle wrapper
+
+
+---
+
+Updated to latest uk.q3c.krail:eventbus-api:0.11.0.0, only affects MockCurrentLocale
+
+
+---
+---
+
+# [0.15.2.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.2.0) (2018-01-08)
 
 ## Summary
 
