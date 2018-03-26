@@ -2,7 +2,25 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.3.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-01-10)
+# [0.15.4.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-03-26)
+
+## Summary
+
+- PatternSource is Serializable. Kotlin updated
+
+
+## Issues closed
+   None
+
+## Detail
+
+PatternSource is Serializable. Kotlin updated
+
+
+---
+---
+
+# [0.15.3.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.3.0) (2018-01-10)
 
 ## Summary
 
@@ -178,29 +196,6 @@ NamedAndDescribed added
 
 NamedAndDescribed added
 
-
----
----
-
-# [0.9.0.0.429340b](https://github.com/davidsowerby/krail-i18n-api/tree/0.9.0.0.429340b) (2017-08-17)
-
-## Summary
-
-- Initial extract from krail core
-- Initial commit
-
-
-## Issues closed
-   None
-
-## Detail
-
-Initial extract from krail core
-
-
----
-
-Initial commit
 
 ---
 ---
