@@ -2,7 +2,25 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.4.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-03-26)
+# [0.15.5.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-03-26)
+
+## Summary
+
+- PatternCacheLoader is Serializable.
+
+
+## Issues closed
+   None
+
+## Detail
+
+PatternCacheLoader is Serializable.
+
+
+---
+---
+
+# [0.15.4.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.4.0) (2018-03-26)
 
 ## Summary
 
@@ -171,30 +189,6 @@ Merged in I18N-persist-api. Added MockTranslate.  I18NPersistenceInfo implements
 ## Detail
 
 Updated eventbus api
-
-
----
----
-
-# [0.10.0.0.c4f19a9](https://github.com/davidsowerby/krail-i18n-api/tree/0.10.0.0.c4f19a9) (2017-08-18)
-
-## Summary
-
-- NamedAndDescribed added
-- NamedAndDescribed added
-
-
-## Issues closed
-   None
-
-## Detail
-
-NamedAndDescribed added
-
-
----
-
-NamedAndDescribed added
 
 
 ---
