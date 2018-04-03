@@ -2,7 +2,31 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.5.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-03-26)
+# [0.15.6.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-04-03)
+
+## Summary
+
+- Corrected version
+- PersistenceInfo and NamedAndDescribed are Serializable.  Kaytee updated
+
+
+## Issues closed
+   None
+
+## Detail
+
+Corrected version
+
+
+---
+
+PersistenceInfo and NamedAndDescribed are Serializable.  Kaytee updated
+
+
+---
+---
+
+# [0.15.5.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.5.0) (2018-03-26)
 
 ## Summary
 
@@ -171,24 +195,6 @@ Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https:/
 ## Detail
 
 Merged in I18N-persist-api. Added MockTranslate.  I18NPersistenceInfo implements PersistenceInfo
-
-
----
----
-
-# [0.10.1.0.01eff1f](https://github.com/davidsowerby/krail-i18n-api/tree/0.10.1.0.01eff1f) (2017-08-18)
-
-## Summary
-
-- Updated eventbus api
-
-
-## Issues closed
-   None
-
-## Detail
-
-Updated eventbus api
 
 
 ---
