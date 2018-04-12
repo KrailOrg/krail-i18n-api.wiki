@@ -2,7 +2,25 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.6.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-04-03)
+# [0.15.7.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-04-12)
+
+## Summary
+
+- Added DefaultLabelKey to provide a null equivalent key of "not specified"
+
+
+## Issues closed
+   None
+
+## Detail
+
+Added DefaultLabelKey to provide a null equivalent key of "not specified"
+
+
+---
+---
+
+# [0.15.6.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.6.0) (2018-04-03)
 
 ## Summary
 
@@ -163,7 +181,7 @@ Updated persist-api, added MockLabelKey
 ## Summary
 
 - Updated persist-api
-- Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/davidsowerby/krail-i18n-api/issues/1)
+- Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/KrailOrg/krail-i18n-api/issues/1)
 
 
 ## Issues closed
@@ -176,25 +194,7 @@ Updated persist-api
 
 ---
 
-Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/davidsowerby/krail-i18n-api/issues/1)
-
-
----
----
-
-# [0.11.0.0.4717715](https://github.com/davidsowerby/krail-i18n-api/tree/0.11.0.0.4717715) (2017-08-19)
-
-## Summary
-
-- Merged in I18N-persist-api. Added MockTranslate.  I18NPersistenceInfo implements PersistenceInfo
-
-
-## Issues closed
-   None
-
-## Detail
-
-Merged in I18N-persist-api. Added MockTranslate.  I18NPersistenceInfo implements PersistenceInfo
+Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/KrailOrg/krail-i18n-api/issues/1)
 
 
 ---
