@@ -2,7 +2,29 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.7.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-04-12)
+# [0.15.8.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-04-25)
+
+## Summary
+
+- Fix [2](https://github.com/KrailOrg/krail-i18n-api/issues/2) CurrentLocale is Serializable.  Kotlin updated
+
+
+## Issues closed
+
+### Tasks
+- [2](https://github.com/KrailOrg/krail-i18n-api/issues/2) Make MockCurrentLocale Serializable
+ 
+
+
+## Detail
+
+Fix [2](https://github.com/KrailOrg/krail-i18n-api/issues/2) CurrentLocale is Serializable.  Kotlin updated
+
+
+---
+---
+
+# [0.15.7.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.7.0) (2018-04-12)
 
 ## Summary
 
@@ -171,30 +193,6 @@ kaytee-plugin and kotlin updated
 ## Detail
 
 Updated persist-api, added MockLabelKey
-
-
----
----
-
-# [0.14.1.0.7a04e97](https://github.com/davidsowerby/krail-i18n-api/tree/0.14.1.0.7a04e97) (2017-08-20)
-
-## Summary
-
-- Updated persist-api
-- Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/KrailOrg/krail-i18n-api/issues/1)
-
-
-## Issues closed
-   None
-
-## Detail
-
-Updated persist-api
-
-
----
-
-Reverted to original PersistenceInfo and DefaultPersistenceInfo, see [1](https://github.com/KrailOrg/krail-i18n-api/issues/1)
 
 
 ---
