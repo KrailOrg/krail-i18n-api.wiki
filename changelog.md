@@ -2,7 +2,25 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.8.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-04-25)
+# [0.15.9.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-05-12)
+
+## Summary
+
+- Dependency updates
+
+
+## Issues closed
+   None
+
+## Detail
+
+Dependency updates
+
+
+---
+---
+
+# [0.15.8.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.8.0) (2018-04-25)
 
 ## Summary
 
@@ -175,24 +193,6 @@ Updated compile dependencies
 ## Detail
 
 kaytee-plugin and kotlin updated
-
-
----
----
-
-# [0.15.0.0.dd44441](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.0.0.dd44441) (2017-08-21)
-
-## Summary
-
-- Updated persist-api, added MockLabelKey
-
-
-## Issues closed
-   None
-
-## Detail
-
-Updated persist-api, added MockLabelKey
 
 
 ---
