@@ -2,7 +2,25 @@
 # Change Log for krail-i18n-api
 
 
-# [0.15.9.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-05-12)
+# [0.15.10.0](https://github.com/davidsowerby/krail-i18n-api/tree/) (2018-05-22)
+
+## Summary
+
+- Removed Mockxxx - these are duplicated in krail-i18n.  CurrentLocale to Kotlin
+
+
+## Issues closed
+   None
+
+## Detail
+
+Removed Mockxxx - these are duplicated in krail-i18n.  CurrentLocale to Kotlin
+
+
+---
+---
+
+# [0.15.9.0](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.9.0) (2018-05-12)
 
 ## Summary
 
@@ -175,24 +193,6 @@ Updated to latest eventbus-api, only affects MockCurrentLocale
 ## Detail
 
 Updated compile dependencies
-
-
----
----
-
-# [0.15.0.1](https://github.com/davidsowerby/krail-i18n-api/tree/0.15.0.1) (2017-10-18)
-
-## Summary
-
-- kaytee-plugin and kotlin updated
-
-
-## Issues closed
-   None
-
-## Detail
-
-kaytee-plugin and kotlin updated
 
 
 ---
